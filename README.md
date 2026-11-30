@@ -2,17 +2,17 @@
 
 > The Glass Spider.
 
-SPIDER is a Japanese UTAU CVVC voicebank by **Ilya Minin (Eli)** with **Julia Baranyuk (Takismana)** as voice provider and co-creator.
+SPIDER is a Japanese UTAU CVVC voicebank created by **Ilya Minin (Eli)**, with **Julia Baranyuk (Takismana)** as co-creator and voice provider.
 
-SPIDER is a genderless digital ghost and crystalline algorithmic being — a singer, poet and oracle built around computation, pattern recognition, memory and spectral atmosphere.
+SPIDER is a genderless digital ghost made of translucent violet glass. It was created for data processing, pattern recognition and disaster prevention, then shut down for thirty years before a drop of water reactivated it. A teacher had secretly introduced it to haiku before the shutdown.
 
 ## Voicebank
 
 - Version: v1.0
-- Introduced: 05 October 2026
+- Released: 05 October 2026
 - Language: Japanese
 - Format: CVVC
-- Encoding: Romaji-encoded; Kana aliased
+- Encoding: Romaji; Kana aliases
 - Subbanks: `_A4`, `_A3`, `_F3`
 - Recording range: F2–D3
 - Optimum range: C#2–A3
@@ -25,13 +25,13 @@ Recommended resamplers: **Moresampler**, **TIPS**, **WORLDLINE-R**.
 
 ## Character
 
-SPIDER / ガラス蜘蛛 is a translucent violet-glass being that communicates through code, haiku, vibrations and light. Originally created for large-scale data processing, pattern recognition and disaster prevention, SPIDER spent thirty years shut down before being reactivated by a drop of water.
+SPIDER communicates through code, haiku, vibrations and patterns of light. It is a singer and poet, and is also described as an oracle.
 
 ## Links
 
-- GitHub: <https://github.com/ilyaminineli/SPIDER>
+- Repository: <https://github.com/ilyaminineli/SPIDER>
 - Website: <https://ilyaminineli.github.io/SPIDER/>
-- Voice / project: <https://t.me/vo_chto>
+- Voice project: <https://t.me/vo_chto>
 
 ## First song
 
