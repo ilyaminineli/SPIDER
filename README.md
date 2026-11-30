@@ -8,24 +8,34 @@ SPIDER is a genderless digital ghost made of translucent violet glass. It was cr
 
 ## Voicebank
 
-These are the values published for SPIDER v1.0. See [the technical specification](docs/VOICEBANK.md) for their source and verification status.
+The values below are transcribed from the supplied manual and bank metadata. See [the technical specification](docs/VOICEBANK.md) for the source-level audit.
 
 - Version: v1.0
-- Released: 05 October 2026
+- Introduced: 05 October 2026
 - Language: Japanese
 - Format: CVVC
-- Encoding: Romaji; Kana aliases
-- Subbanks: **_A4**, **_A3**, **_F3**
-- Recording range: F2–D3
-- Optimum range: C#2–A3
-- Optimum tempo: 80–150 BPM
+- Encoding / aliases: Romaji and Kana; CVVC alias entries
+- Default phonemizer: Japanese Presamp (OpenUtau)
+- Recording range (manual): F2–D3
+- Optimum range (manual): C#2–A3
+- Optimum tempo (manual): 80–150 BPM
 - Engine: UTAU / OpenUtau
-- Sample format: 44.1 kHz / 16-bit
-- Approx. installed size: ~500 MB (project estimate)
 
-The GitHub release provides SPIDER.zip, a 57,145,747-byte (about 54.5 MiB) compressed download. This is separate from the estimated installed size.
+**Subbanks and configured tone ranges**
 
-Recommended resamplers: **Moresampler**, **TIPS**, **WORLDLINE-R**.
+| Subbank | Tone range |
+|---|---|
+| `_A4` | G4–B7 |
+| `_A3` | G#3–B7 |
+| `_F3` | C1–F#4 |
+
+The supplied `oto.ini` contains 292 entries referencing 88 WAV filenames. It has 158 Kana aliases, 133 Romaji/CVVC aliases and one boundary marker. The OTO data parses without malformed entries or duplicate aliases.
+
+The older website's 44.1 kHz / 16-bit sample-format claim is not confirmed by the supplied files; WAV headers are still needed. The ~500 MB installed-size figure remains a project estimate.
+
+GitHub lists the SPIDER.zip release download as 57,145,747 bytes (about 54.5 MiB compressed).
+
+Recommended resamplers listed by the project: **Moresampler**, **TIPS**, **WORLDLINE-R**.
 
 ## Character
 
