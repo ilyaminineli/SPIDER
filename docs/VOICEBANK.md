@@ -60,7 +60,7 @@ The supplied `oto.ini` decodes as Shift-JIS and parses as follows:
 |---|---:|
 | OTO entries | 292 |
 | Distinct WAV filenames referenced | 88 |
-| Kana alias entries | 158 |
+| alias entries containing Kana | 158 |
 | Romaji / CVVC alias entries | 133 |
 | Boundary marker entries (`-`) | 1 |
 | Duplicate alias strings | 0 |
