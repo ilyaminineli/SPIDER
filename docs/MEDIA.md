@@ -1,21 +1,19 @@
 # SPIDER — Media Archive
 
-## First song
+## First listed song
 
 ### くらやみのまちかどで feat. SPIDER
 
-The repository README identifies **くらやみのまちかどで feat. SPIDER** as SPIDER's first song.
+The project README lists **くらやみのまちかどで feat. SPIDER** as SPIDER's first song.
 
-The current repository does not contain a public URL for the work, so the site does not invent one. Add the canonical video or release URL here when available.
+- [Watch on YouTube](https://youtu.be/yKywhBjlUKI?si=nqBgPnwKHj2mmNpz)
+- [Download the SPIDER voicebank on BowlRoll](https://bowlroll.net/file/361798)
+- [SPIDER v1.0 GitHub release](https://github.com/ilyaminineli/SPIDER/releases/tag/Release)
 
-## Future media
+The video, BowlRoll package and GitHub release are separate links. The release page identifies the voicebank package as v1.0, published on 05 October 2026.
 
-This archive can be expanded with:
+## Archive scope
 
-- original songs
-- covers
-- music videos
-- demos
-- UST / USTX examples
-- collaborations
-- community works featuring SPIDER
+This page records media specifically listed for SPIDER. Works featuring 友人 (Eugene), 友人RE or other voicebanks belong in the separate 友人 music archive, and should not be labelled as SPIDER releases.
+
+Add further entries only when the title, participating voicebank and source link can be checked.
