@@ -29,7 +29,7 @@ The values below are transcribed from the supplied manual and bank metadata. See
 | `_A3` | G#3–B7 |
 | `_F3` | C1–F#4 |
 
-The supplied `oto.ini` contains 292 entries referencing 88 WAV filenames. It has 158 Kana aliases, 133 Romaji/CVVC aliases and one boundary marker. The OTO data parses without malformed entries or duplicate aliases.
+The supplied `oto.ini` contains 292 entries referencing 88 WAV filenames. It has 158 aliases containing Kana, 133 Romaji/CVVC aliases and one boundary marker. The OTO data parses without malformed entries or duplicate aliases.
 
 The older website's 44.1 kHz / 16-bit sample-format claim is not confirmed by the supplied files; WAV headers are still needed. The ~500 MB installed-size figure remains a project estimate.
 
