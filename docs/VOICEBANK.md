@@ -49,6 +49,8 @@ The public SPIDER repository does not track the voicebank's `character.yaml`, `p
 - Subbank aliases, pitch ranges, optimum range, optimum tempo, Kana aliasing and sample format remain **project-documented values**, not package-verified values.
 - The approximate installed size remains a project estimate. Do not use the compressed download size as a substitute for it.
 
+One published pair needs particular attention: the stated recording range (F2–D3) is narrower than the stated optimum range (C#2–A3). The available documentation does not explain whether these labels describe different kinds of range. Both values are retained as published; neither has been reinterpreted.
+
 These values are retained rather than guessed or silently changed. To mark them package-verified, compare this table with the released archive's metadata and recordings, especially `character.yaml`, `prefix.map`, `oto.ini` and the WAV format headers.
 
 ## Recommended tools
