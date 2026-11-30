@@ -1,9 +1,77 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="SPIDER日本語CVVC UTAUボイスバンクの技術仕様。"><title>SPIDER — 技術仕様</title>
-<link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../style-fixes.css"><link rel="stylesheet" href="../language-switcher.css">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&display=swap" rel="stylesheet"></head>
-<body><header class="site-header"><div class="site-header-inner"><a class="site-title-link" href="../index.html">SPIDER <span class="site-subtitle">THE GLASS SPIDER · ガラス蜘蛛 · eli_lab</span></a></div></header>
-<nav aria-label="Main navigation"><a class="" href="../index.html">Home</a><a class="" href="../character.html">Character</a><a class="active" href="../voicebank.html">Voicebank</a><a class="" href="../background.html">Background</a><a class="" href="../media.html">Media</a><a class="" href="../resources.html">Resources</a><a class="" href="../download.html">Download</a><a class="" href="../terms.html">Terms</a><a class="" href="../contact.html">Contact</a><a class="language-switcher" href="../index.html"><span class="lang-current">JA</span><span class="lang-divider">/</span><span class="lang-other">EN</span></a></nav><main><section class="page-intro"><p class="eyebrow">VOICEBANK · v1.0</p><h1>技術仕様 <span>UTAU / OPENUTAU</span></h1><p class="lead">2026年10月5日公開。</p></section>
-<section class="profile-grid"><div class="paper-section"><dl class="profile-list"><div><dt>エンジン</dt><dd>UTAU / OpenUtau</dd></div><div><dt>言語</dt><dd>日本語</dd></div><div><dt>形式</dt><dd>CVVC</dd></div><div><dt>エンコーディング</dt><dd>Romaji</dd></div><div><dt>サブバンク</dt><dd>_A4 / _A3 / _F3</dd></div></dl></div><div class="paper-section"><dl class="profile-list"><div><dt>録音レンジ</dt><dd>F2–D3</dd></div><div><dt>推奨レンジ</dt><dd>C#2–A3</dd></div><div><dt>テンポ</dt><dd>80–150 BPM</dd></div><div><dt>サンプル</dt><dd>44.1 kHz / 16-bit</dd></div><div><dt>サイズ</dt><dd>約500 MB</dd></div></dl></div></section>
-<section><div class="section-heading"><span>02</span><h2>推奨ツール</h2></div><div class="tag-cloud"><span>Moresampler</span><span>TIPS</span><span>WORLDLINE-R</span><span>UTAU</span><span>OpenUtau</span></div></section></main><footer><p>© 2026 SPIDER / ガラス蜘蛛 · <a href="https://github.com/ilyaminineli/SPIDER">GitHub</a></p></footer></body></html>
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="SPIDER v1.0 日本語CVVC UTAUボイスバンクの仕様と出典。">
+    <title>SPIDER — 技術仕様</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style-fixes.css">
+    <link rel="stylesheet" href="../language-switcher.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BIZ+UDMincho&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="site-header-inner"><a class="site-title-link" href="../index.html">SPIDER <span
+                    class="site-subtitle">THE GLASS SPIDER · ガラス蜘蛛 · eli_lab</span></a></div>
+    </header>
+    <nav aria-label="Main navigation"><a class="" href="index.html">Home</a><a class=""
+            href="character.html">Character</a><a class="active" href="voicebank.html">Voicebank</a><a class=""
+            href="background.html">Background</a><a class="" href="media.html">Media</a><a class=""
+            href="resources.html">Resources</a><a class="" href="download.html">Download</a><a class=""
+            href="terms.html">Terms</a><a class="" href="contact.html">Contact</a><a class="language-switcher"
+            href="../voicebank.html"><span class="lang-current">日本語</span><span class="lang-divider">/</span><span
+                class="lang-other">EN</span></a></nav>
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">VOICEBANK · v1.0</p>
+            <h1>技術仕様 <span>UTAU / OPENUTAU</span></h1>
+            <p class="lead">2026年10月5日公開。</p>
+        </section>
+        <section class="profile-grid">
+            <div class="paper-section">
+                <div class="section-heading"><span>01</span><h2>公開されている仕様</h2></div>
+                <dl class="profile-list">
+                    <div><dt>対応エンジン</dt><dd>UTAU / OpenUtau</dd></div>
+                    <div><dt>言語</dt><dd>日本語</dd></div>
+                    <div><dt>録音方式</dt><dd>CVVC</dd></div>
+                    <div><dt>エンコーディング</dt><dd>Romaji</dd></div>
+                    <div><dt>エイリアス</dt><dd>CVVC / Kana</dd></div>
+                    <div><dt>サブバンク</dt><dd>_A4 / _A3 / _F3</dd></div>
+                    <div><dt>録音レンジ</dt><dd>F2–D3</dd></div>
+                    <div><dt>推奨レンジ</dt><dd>C#2–A3</dd></div>
+                    <div><dt>推奨テンポ</dt><dd>80–150 BPM</dd></div>
+                    <div><dt>サンプル形式</dt><dd>44.1 kHz / 16-bit</dd></div>
+                    <div><dt>展開後のサイズ</dt><dd>約500 MB（公開資料に記載された概算）</dd></div>
+                </dl>
+            </div>
+            <div class="paper-section">
+                <div class="section-heading"><span>02</span><h2>推奨ツール</h2></div>
+                <div class="tag-cloud"><span>Moresampler</span><span>TIPS</span><span>WORLDLINE-R</span></div>
+                <p>プロジェクトの仕様書に記載されているリサンプラーです。</p>
+            </div>
+        </section>
+        <section class="paper-section">
+            <div class="section-heading"><span>03</span><h2>配布パッケージ</h2></div>
+            <dl class="profile-list">
+                <div><dt>アーカイブ</dt><dd><a href="https://github.com/ilyaminineli/SPIDER/releases/download/Release/SPIDER.zip">SPIDER.zip</a></dd></div>
+                <div><dt>圧縮ファイルのサイズ</dt><dd>57,145,747 bytes · 約54.5 MiB</dd></div>
+                <div><dt>SHA-256</dt><dd><code>3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10</code></dd></div>
+                <div><dt>公開日</dt><dd>2026年10月5日</dd></div>
+            </dl>
+            <p>約500 MBという数値は、プロジェクト資料に記載された展開後サイズの概算です。ダウンロードするZIPのサイズとは異なり、今回の確認では展開後の容量を測定していません。</p>
+        </section>
+        <section class="glass-note">
+            <strong>仕様値の確認状況：</strong>GitHubのリリース情報では、日本語CVVCボイスバンクであること、配布ファイル名、圧縮サイズ、チェックサムを確認できます。サブバンク名、各レンジ、推奨テンポ、エイリアス、サンプル形式はプロジェクト資料に記載された値です。このリポジトリには <code>character.yaml</code>、<code>prefix.map</code>、<code>oto.ini</code>、元のWAVファイルが含まれていないため、配布パッケージ内部との照合はできていません。詳しくは <a href="../docs/VOICEBANK.md">VOICEBANK.md</a> を参照してください。
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 SPIDER / ガラス蜘蛛 · <a href="https://github.com/ilyaminineli/SPIDER">GitHub</a></p>
+    </footer>
+</body>
+
+</html>
