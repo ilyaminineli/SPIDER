@@ -30,17 +30,23 @@
     {
       "suffix": "_A4",
       "prefix": "",
-      "tone_ranges": ["G4-B7"]
+      "tone_ranges": [
+        "G4-B7"
+      ]
     },
     {
       "suffix": "_A3",
       "prefix": "",
-      "tone_ranges": ["G#3-B7"]
+      "tone_ranges": [
+        "G#3-B7"
+      ]
     },
     {
       "suffix": "_F3",
       "prefix": "",
-      "tone_ranges": ["C1-F#4"]
+      "tone_ranges": [
+        "C1-F#4"
+      ]
     }
   ],
   "recording_range": "F2-D3",
@@ -56,13 +62,13 @@
     "encoding": "Shift-JIS",
     "entries": 292,
     "distinct_wav_filenames_referenced": 88,
-    "kana_alias_entries": 158,
     "romaji_cvvc_alias_entries": 133,
     "boundary_marker_entries": 1,
     "unique_alias_strings": 292,
     "duplicate_aliases": 0,
     "malformed_entries": 0,
-    "audio_file_presence_checked": false
+    "audio_file_presence_checked": false,
+    "alias_entries_containing_kana": 158
   },
   "technical_specification_status": "Subbank suffixes and per-bank tone ranges were checked against supplied character.yaml. Whole-bank range and tempo fields were transcribed from Manual.pdf page 2. OTO alias rows were parsed from supplied oto.ini. WAV existence and headers remain unverified.",
   "release_archive": {
@@ -98,5 +104,8 @@
     "usage": "docs/USAGE.md",
     "terms": "TERMS.md"
   },
-  "first_song_url": "https://youtu.be/yKywhBjlUKI?si=nqBgPnwKHj2mmNpz"
+  "first_song_url": "https://youtu.be/yKywhBjlUKI?si=nqBgPnwKHj2mmNpz",
+  "range": "C#2-A3",
+  "character_text_file_encoding": "Shift-JIS",
+  "oto_ini_encoding": "Shift-JIS"
 }
