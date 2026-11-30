@@ -18,18 +18,53 @@
     "CVVC",
     "Kana"
   ],
+  "singer_type": "classic",
+  "text_file_encoding": "Shift-JIS",
+  "default_phonemizer": "OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer",
   "subbanks": [
     "_A4",
     "_A3",
     "_F3"
   ],
+  "subbank_tone_ranges": [
+    {
+      "suffix": "_A4",
+      "prefix": "",
+      "tone_ranges": ["G4-B7"]
+    },
+    {
+      "suffix": "_A3",
+      "prefix": "",
+      "tone_ranges": ["G#3-B7"]
+    },
+    {
+      "suffix": "_F3",
+      "prefix": "",
+      "tone_ranges": ["C1-F#4"]
+    }
+  ],
   "recording_range": "F2-D3",
-  "range": "C#2-A3",
+  "optimum_range": "C#2-A3",
+  "range_field_in_manual": "n/a",
   "optimal_bpm": "80-150",
-  "sample_format": "44.1kHz / 16-bit",
+  "sample_reference": "doremi_solfege.wav",
+  "sample_format": null,
+  "sample_format_status": "Not verified from WAV headers; no audio files were supplied in this audit.",
   "approx_size": "~500MB",
-  "approx_size_basis": "Project-documented installed-size estimate; not measured from the release archive in this audit.",
-  "technical_specification_status": "Published v1.0 values; subbanks, ranges, aliases, tempo and sample format have not been checked against the release archive contents.",
+  "approx_size_basis": "Project-documented installed-size estimate; not measured from the supplied files or extracted archive.",
+  "oto_ini_audit": {
+    "encoding": "Shift-JIS",
+    "entries": 292,
+    "distinct_wav_filenames_referenced": 88,
+    "kana_alias_entries": 158,
+    "romaji_cvvc_alias_entries": 133,
+    "boundary_marker_entries": 1,
+    "unique_alias_strings": 292,
+    "duplicate_aliases": 0,
+    "malformed_entries": 0,
+    "audio_file_presence_checked": false
+  },
+  "technical_specification_status": "Subbank suffixes and per-bank tone ranges were checked against supplied character.yaml. Whole-bank range and tempo fields were transcribed from Manual.pdf page 2. OTO alias rows were parsed from supplied oto.ini. WAV existence and headers remain unverified.",
   "release_archive": {
     "filename": "SPIDER.zip",
     "compressed_size_bytes": 57145747,
