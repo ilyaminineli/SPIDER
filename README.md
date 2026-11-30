@@ -8,18 +8,22 @@ SPIDER is a genderless digital ghost made of translucent violet glass. It was cr
 
 ## Voicebank
 
+These are the values published for SPIDER v1.0. See [the technical specification](docs/VOICEBANK.md) for their source and verification status.
+
 - Version: v1.0
 - Released: 05 October 2026
 - Language: Japanese
 - Format: CVVC
 - Encoding: Romaji; Kana aliases
-- Subbanks: `_A4`, `_A3`, `_F3`
+- Subbanks: _A4, _A3, _F3
 - Recording range: F2–D3
 - Optimum range: C#2–A3
 - Optimum tempo: 80–150 BPM
 - Engine: UTAU / OpenUtau
 - Sample format: 44.1 kHz / 16-bit
-- Approx. size: ~500 MB
+- Approx. installed size: ~500 MB (project estimate)
+
+The GitHub release provides SPIDER.zip, a 57,145,747-byte (about 54.5 MiB) compressed download. This is separate from the estimated installed size.
 
 Recommended resamplers: **Moresampler**, **TIPS**, **WORLDLINE-R**.
 
@@ -33,7 +37,7 @@ SPIDER communicates through code, haiku, vibrations and patterns of light. It is
 - Website: <https://ilyaminineli.github.io/SPIDER/>
 - Voice project: <https://t.me/vo_chto>
 
-## First song
+## First listed song
 
 **くらやみのまちかどで feat. SPIDER**
 
