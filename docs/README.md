@@ -4,6 +4,7 @@
 - `VOICEBANK.md` — v1.0 technical specification and source-verification notes
 - `USAGE.md` — UTAU / OpenUtau usage guide
 - `MANUAL.md` — concise manual reference
+- `Manual.pdf` — formatted manual
 - `MEDIA.md` — SPIDER song and release links
 - `RELEASES.md` — release history
 - `../TERMS.md` — current terms of use
