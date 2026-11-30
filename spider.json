@@ -28,6 +28,15 @@
   "optimal_bpm": "80-150",
   "sample_format": "44.1kHz / 16-bit",
   "approx_size": "~500MB",
+  "approx_size_basis": "Project-documented installed-size estimate; not measured from the release archive in this audit.",
+  "technical_specification_status": "Published v1.0 values; subbanks, ranges, aliases, tempo and sample format have not been checked against the release archive contents.",
+  "release_archive": {
+    "filename": "SPIDER.zip",
+    "compressed_size_bytes": 57145747,
+    "compressed_size_mib": 54.5,
+    "sha256": "3d84cd9e13e0dd9fbbe2a530848993eb820ec87a2f62250d0c6efe2f7a057f10",
+    "source": "https://github.com/ilyaminineli/SPIDER/releases/tag/Release"
+  },
   "gender": "Genderless",
   "pronouns": "it/its",
   "species": "Digital ghost / Crystalline algorithmic being",
