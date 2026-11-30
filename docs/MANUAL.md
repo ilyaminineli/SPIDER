@@ -31,7 +31,7 @@ SPIDER is a genderless, non-aggressive digital ghost of translucent violet glass
 
 These are the per-subbank `tone_ranges` in the supplied metadata. They are distinct from the whole-bank labels printed on page 2.
 
-The metadata sets the default phonemizer to `OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer`. The supplied `oto.ini` contains 292 Shift-JIS alias records: 158 Kana aliases, 133 Romaji/CVVC aliases and one boundary marker.
+The metadata sets the default phonemizer to `OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer`. The supplied `oto.ini` contains 292 Shift-JIS alias records: 158 aliases containing Kana, 133 Romaji/CVVC aliases and one boundary marker.
 
 The manual does not state a sample rate or bit depth. The WAV files were not supplied, so the previously published 44.1 kHz / 16-bit value has not been confirmed from audio headers.
 
