@@ -15,7 +15,7 @@ These are the values published for SPIDER v1.0. See [the technical specification
 - Language: Japanese
 - Format: CVVC
 - Encoding: Romaji; Kana aliases
-- Subbanks: _A4, _A3, _F3
+- Subbanks: **_A4**, **_A3**, **_F3**
 - Recording range: F2–D3
 - Optimum range: C#2–A3
 - Optimum tempo: 80–150 BPM
