@@ -36,10 +36,14 @@
                     <div><dt>エンコーディング</dt><dd>Romaji</dd></div>
                     <div><dt>エイリアス</dt><dd>CVVC / Kana</dd></div>
                     <div><dt>サブバンク</dt><dd>_A4 / _A3 / _F3</dd></div>
-                    <div><dt>録音レンジ</dt><dd>F2–D3</dd></div>
-                    <div><dt>推奨レンジ</dt><dd>C#2–A3</dd></div>
-                    <div><dt>推奨テンポ</dt><dd>80–150 BPM</dd></div>
-                    <div><dt>サンプル形式</dt><dd>44.1 kHz / 16-bit</dd></div>
+                    <div><dt>_A4 の tone range</dt><dd>G4–B7</dd></div>
+                    <div><dt>_A3 の tone range</dt><dd>G#3–B7</dd></div>
+                    <div><dt>_F3 の tone range</dt><dd>C1–F#4</dd></div>
+                    <div><dt>録音レンジ</dt><dd>F2–D3（マニュアル記載）</dd></div>
+                    <div><dt>推奨レンジ</dt><dd>C#2–A3（マニュアル記載）</dd></div>
+                    <div><dt>推奨テンポ</dt><dd>80–150 BPM（マニュアル記載）</dd></div>
+                    <div><dt>既定のフォネマイザー</dt><dd>Japanese Presamp（OpenUtau）</dd></div>
+                    <div><dt>テキスト / OTOの文字コード</dt><dd>Shift-JIS</dd></div>
                     <div><dt>展開後のサイズ</dt><dd>約500 MB（公開資料に記載された概算）</dd></div>
                 </dl>
             </div>
@@ -59,8 +63,12 @@
             </dl>
             <p>約500 MBという数値は、プロジェクト資料に記載された展開後サイズの概算です。ダウンロードするZIPのサイズとは異なり、今回の確認では展開後の容量を測定していません。</p>
         </section>
-        <section class="glass-note">
-            <strong>レンジについて：</strong>公開されている録音レンジ（F2–D3）は、推奨レンジ（C#2–A3）より狭くなっています。参照できた資料には、この2つの定義の違いが説明されていません。配布パッケージを確認するまで、両方の値を変更せずに掲載します。<br><strong>仕様値の確認状況：</strong>GitHubのリリース情報では、日本語CVVCボイスバンクであること、配布ファイル名、圧縮サイズ、チェックサムを確認できます。サブバンク名、各レンジ、推奨テンポ、エイリアス、サンプル形式はプロジェクト資料に記載された値です。このリポジトリには <code>character.yaml</code>、<code>prefix.map</code>、<code>oto.ini</code>、元のWAVファイルが含まれていないため、配布パッケージ内部との照合はできていません。詳しくは <a href="../docs/VOICEBANK.md">VOICEBANK.md</a> を参照してください。
+        <section class="paper-section">
+            <div class="section-heading"><span>04</span><h2>ソースファイルとの照合</h2></div>
+            <p><code>character.yaml</code> には3つのサブバンク接尾辞、それぞれの tone range、空の prefix、Japanese Presamp の既定フォネマイザーが記載されています。マニュアルにある全体の録音レンジ（F2–D3）、推奨レンジ（C#2–A3）、テンポ（80–150 BPM）は別の項目です。サブバンクごとのレンジと置き換えてはいけません。</p>
+            <p>提供された Shift-JIS の <code>oto.ini</code> は292件すべて読み取り可能でした。内訳はKanaエイリアス158件、Romaji/CVVCエイリアス133件、境界マーカー1件です。88種類のWAVファイル名を参照し、エイリアスの重複や不正な行はありません。ただしWAV本体は提供されていないため、ファイルの存在やヘッダーは未確認です。</p>
+            <p>マニュアルにはサンプルレートとビット深度の記載がありません。以前のウェブページにあった44.1 kHz / 16-bitという値は未検証のため、WAVヘッダーを確認するまで仕様から外しました。約500 MBという展開後サイズは引き続き概算です。</p>
+            <p>詳しい出典と確認内容は <a href="../docs/VOICEBANK.md">VOICEBANK.md</a> を参照してください。</p>
         </section>
     </main>
     <footer>
