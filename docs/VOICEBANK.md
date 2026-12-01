@@ -8,17 +8,17 @@ This specification has now been checked against the supplied `character.yaml`, `
 
 ## Bank metadata — character.yaml
 
-| Property | Source value |
-|---|---|
-| Name | SPIDER |
-| Version | `v_1.0` |
-| Singer type | `classic` |
-| Author | Ilya Minin (Eli) |
-| Team | `eli_lab` |
-| Voice | Takismana |
-| Default phonemizer | `OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer` |
-| Character text encoding | Shift-JIS |
-| Sample reference | `doremi_solfege.wav` |
+| Property                | Source value                                        |
+| ----------------------- | --------------------------------------------------- |
+| Name                    | SPIDER                                              |
+| Version                 | `v_1.0`                                             |
+| Singer type             | `classic`                                           |
+| Author                  | Ilya Minin (Eli)                                    |
+| Team                    | `eli_lab`                                           |
+| Voice                   | Takismana                                           |
+| Default phonemizer      | `OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer` |
+| Character text encoding | Shift-JIS                                           |
+| Sample reference        | `doremi_solfege.wav`                                |
 
 The separate `character.txt` repeats the name, author, sample reference and project URL. Its Japanese character-name text decodes correctly as Shift-JIS. The YAML itself is UTF-8 with a BOM; its `text_file_encoding: shift_jis` setting describes the associated character text file.
 
@@ -27,10 +27,10 @@ The separate `character.txt` repeats the name, author, sample reference and proj
 These are the exact `suffix` and `tone_ranges` values from `character.yaml`. Each bank has an empty prefix.
 
 | Subbank suffix | Prefix | Configured tone range |
-|---|---|---|
-| `_A4` | empty | G4–B7 |
-| `_A3` | empty | G#3–B7 |
-| `_F3` | empty | C1–F#4 |
+| -------------- | ------ | --------------------- |
+| `_A4`          | empty  | G4–B7                 |
+| `_A3`          | empty  | G#3–B7                |
+| `_F3`          | empty  | C1–F#4                |
 
 These per-subbank ranges are now source-verified from the metadata supplied for this audit. Do not replace them with the separate overall range fields in the manual.
 
@@ -38,17 +38,17 @@ These per-subbank ranges are now source-verified from the metadata supplied for 
 
 Page 2 of the six-page manual lists the following fields:
 
-| Manual label | Printed value |
-|---|---|
-| Type | CVVC |
-| Language | Japanese |
-| Reclist | CVVC |
-| Recording range | F2–D3 |
-| Genre | any |
-| Optimum range | C#2–A3 |
-| Tempo | 80–150 BPM |
-| Range | n/a |
-| Formats | Romaji-encoded, aliased, Romaji encoded, Kana aliased |
+| Manual label    | Printed value                                         |
+| --------------- | ----------------------------------------------------- |
+| Type            | CVVC                                                  |
+| Language        | Japanese                                              |
+| Reclist         | CVVC                                                  |
+| Recording range | F2–D3                                                 |
+| Genre           | any                                                   |
+| Optimum range   | C#2–A3                                                |
+| Tempo           | 80–150 BPM                                            |
+| Range           | n/a                                                   |
+| Formats         | Romaji-encoded, aliased, Romaji encoded, Kana aliased |
 
 The manual presents **recording range**, **optimum range** and the separate **Range: n/a** field as distinct labels. The metadata also contains per-subbank `tone_ranges`. Those fields are preserved separately rather than treated as interchangeable.
 
@@ -56,15 +56,15 @@ The manual presents **recording range**, **optimum range** and the separate **Ra
 
 The supplied `oto.ini` decodes as Shift-JIS and parses as follows:
 
-| Check | Result |
-|---|---:|
-| OTO entries | 292 |
-| Distinct WAV filenames referenced | 88 |
-| alias entries containing Kana | 158 |
-| Romaji / CVVC alias entries | 133 |
-| Boundary marker entries (`-`) | 1 |
-| Duplicate alias strings | 0 |
-| Malformed entries | 0 |
+| Check                             | Result |
+| --------------------------------- | -----: |
+| OTO entries                       |    292 |
+| Distinct WAV filenames referenced |     88 |
+| alias entries containing Kana     |    158 |
+| Romaji / CVVC alias entries       |    133 |
+| Boundary marker entries (`-`)     |      1 |
+| Duplicate alias strings           |      0 |
+| Malformed entries                 |      0 |
 
 Each non-empty line parsed into a filename, alias and five numeric OTO parameters. All 292 entries had six comma-separated fields and valid numeric parameters. No duplicate alias strings were found.
 

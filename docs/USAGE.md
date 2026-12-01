@@ -14,10 +14,10 @@ SPIDER is a Japanese CVVC voicebank for UTAU and OpenUtau.
 ## Subbanks
 
 | Subbank | Configured tone range |
-|---|---|
-| `_A4` | G4–B7 |
-| `_A3` | G#3–B7 |
-| `_F3` | C1–F#4 |
+| ------- | --------------------- |
+| `_A4`   | G4–B7                 |
+| `_A3`   | G#3–B7                |
+| `_F3`   | C1–F#4                |
 
 The manual separately lists a recording range of F2–D3, an optimum range of C#2–A3 and a tempo of 80–150 BPM. These are whole-bank manual fields, not substitutes for the per-subbank tone ranges.
 

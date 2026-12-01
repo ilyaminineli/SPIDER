@@ -1,30 +1,29 @@
 html {
-    overflow-x: hidden
+  overflow-x: hidden;
 }
 
 body {
-    min-height: 100vh
+  min-height: 100vh;
 }
 
 button,
 a {
-    -webkit-tap-highlight-color: transparent
+  -webkit-tap-highlight-color: transparent;
 }
 
 :focus-visible {
-    outline: 2px solid var(--blue);
-    outline-offset: 3px
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
 }
 
-@media(max-width:760px) {
+@media (max-width: 760px) {
+  .media-grid,
+  .telegram-grid,
+  .media-feature {
+    grid-template-columns: 1fr;
+  }
 
-    .media-grid,
-    .telegram-grid,
-    .media-feature {
-        grid-template-columns: 1fr
-    }
-
-    .media-feature {
-        padding: .8rem
-    }
+  .media-feature {
+    padding: 0.8rem;
+  }
 }

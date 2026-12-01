@@ -24,10 +24,10 @@ The values below are transcribed from the supplied manual and bank metadata. See
 **Subbanks and configured tone ranges**
 
 | Subbank | Tone range |
-|---|---|
-| `_A4` | G4–B7 |
-| `_A3` | G#3–B7 |
-| `_F3` | C1–F#4 |
+| ------- | ---------- |
+| `_A4`   | G4–B7      |
+| `_A3`   | G#3–B7     |
+| `_F3`   | C1–F#4     |
 
 The supplied `oto.ini` contains 292 entries referencing 88 WAV filenames. It has 158 aliases containing Kana, 133 Romaji/CVVC aliases and one boundary marker. The OTO data parses without malformed entries or duplicate aliases.
 
@@ -63,4 +63,4 @@ SPIDER communicates through code, haiku, vibrations and patterns of light. It is
 - Co-creator / Voice Provider: Julia Baranyuk (Takismana)
 - OTO / Technical: eikton
 
-*SPIDER v1.0 · Released 05 October 2026*
+_SPIDER v1.0 · Released 05 October 2026_

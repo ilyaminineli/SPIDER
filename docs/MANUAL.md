@@ -8,26 +8,26 @@ SPIDER is a genderless, non-aggressive digital ghost of translucent violet glass
 
 ## Voicebank — Manual page 2
 
-| Manual field | Printed value |
-|---|---|
-| Introduced | 05.10.2026 |
-| Type | CVVC |
-| Language | Japanese |
-| Reclist | CVVC |
-| Recording range | F2–D3 |
-| Genre | any |
-| Optimum range | C#2–A3 |
-| Tempo | 80–150 BPM |
-| Range | n/a |
-| Formats | Romaji-encoded, aliased, Romaji encoded, Kana aliased |
+| Manual field    | Printed value                                         |
+| --------------- | ----------------------------------------------------- |
+| Introduced      | 05.10.2026                                            |
+| Type            | CVVC                                                  |
+| Language        | Japanese                                              |
+| Reclist         | CVVC                                                  |
+| Recording range | F2–D3                                                 |
+| Genre           | any                                                   |
+| Optimum range   | C#2–A3                                                |
+| Tempo           | 80–150 BPM                                            |
+| Range           | n/a                                                   |
+| Formats         | Romaji-encoded, aliased, Romaji encoded, Kana aliased |
 
 ## Configured subbanks — character.yaml
 
 | Suffix | Tone range |
-|---|---|
-| `_A4` | G4–B7 |
-| `_A3` | G#3–B7 |
-| `_F3` | C1–F#4 |
+| ------ | ---------- |
+| `_A4`  | G4–B7      |
+| `_A3`  | G#3–B7     |
+| `_F3`  | C1–F#4     |
 
 These are the per-subbank `tone_ranges` in the supplied metadata. They are distinct from the whole-bank labels printed on page 2.
 

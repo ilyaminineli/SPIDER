@@ -1,52 +1,33 @@
 {
   "name": "SPIDER",
-  "aliases": [
-    "The Glass Spider",
-    "Garasu Kumo (ガラス蜘蛛)"
-  ],
+  "aliases": ["The Glass Spider", "Garasu Kumo (ガラス蜘蛛)"],
   "type": "UTAU voicebank",
   "version": "v1.0",
   "introduced": "2026-10-05",
-  "engines": [
-    "UTAU",
-    "OpenUtau"
-  ],
+  "engines": ["UTAU", "OpenUtau"],
   "language": "Japanese",
   "recording_method": "CVVC",
   "encoding": "Romaji-encoded",
-  "aliasing": [
-    "CVVC",
-    "Kana"
-  ],
+  "aliasing": ["CVVC", "Kana"],
   "singer_type": "classic",
   "text_file_encoding": "Shift-JIS",
   "default_phonemizer": "OpenUtau.Plugin.Builtin.JapanesePresampPhonemizer",
-  "subbanks": [
-    "_A4",
-    "_A3",
-    "_F3"
-  ],
+  "subbanks": ["_A4", "_A3", "_F3"],
   "subbank_tone_ranges": [
     {
       "suffix": "_A4",
       "prefix": "",
-      "tone_ranges": [
-        "G4-B7"
-      ]
+      "tone_ranges": ["G4-B7"]
     },
     {
       "suffix": "_A3",
       "prefix": "",
-      "tone_ranges": [
-        "G#3-B7"
-      ]
+      "tone_ranges": ["G#3-B7"]
     },
     {
       "suffix": "_F3",
       "prefix": "",
-      "tone_ranges": [
-        "C1-F#4"
-      ]
+      "tone_ranges": ["C1-F#4"]
     }
   ],
   "recording_range": "F2-D3",

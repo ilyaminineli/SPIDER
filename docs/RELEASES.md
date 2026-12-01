@@ -4,7 +4,7 @@
 
 Initial public release of the SPIDER Japanese CVVC voicebank.
 
-- **_A4**, **_A3** and **_F3** subbanks (published specification)
+- **\_A4**, **\_A3** and **\_F3** subbanks (published specification)
 - Romaji encoding and Kana / CVVC aliases (published specification)
 - UTAU / OpenUtau compatibility
 - Manual, character documentation and visual assets
