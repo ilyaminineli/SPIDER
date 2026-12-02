@@ -248,3 +248,48 @@ img {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Reading-scale refinements from the desktop and mobile browser review. */
+nav a {
+  min-height: 2.75rem;
+  font-size: 0.78rem;
+}
+
+.button,
+.text-link,
+.doc-link,
+.contact-card {
+  min-height: 2.75rem;
+  font-size: 0.82rem;
+  padding: 0.64rem 0.9rem;
+}
+
+.eyebrow {
+  font-size: 0.72rem;
+}
+
+.profile-list dt,
+.mini-spec span {
+  font-size: 0.72rem;
+}
+
+.profile-list dd,
+.mini-spec strong {
+  font-size: 0.9rem;
+}
+
+.tag-cloud span,
+.status-badge {
+  font-size: 0.72rem;
+}
+
+.small-note {
+  font-size: 0.82rem;
+}
+
+@media (max-width: 480px) {
+  nav a {
+    font-size: 0.78rem;
+    min-height: 2.75rem;
+  }
+}
