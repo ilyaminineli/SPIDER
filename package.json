@@ -1,0 +1,9 @@
+{
+  "name": "spider-browser-qa",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.65.1"
+  }
+}
