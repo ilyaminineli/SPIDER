@@ -1,0 +1,69 @@
+name: Browser accessibility and visual QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/*.html"
+      - "*.css"
+      - "assets/**"
+      - "tests/**"
+      - "package.json"
+      - ".github/workflows/browser-qa.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: browser-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  chromium-qa:
+    name: Chromium · desktop, tablet and mobile
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      SITE_BASE_URL: https://ilyaminineli.github.io/SPIDER
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install pinned browser QA dependencies
+        run: npm install --no-package-lock
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Wait for the current GitHub Pages build
+        shell: bash
+        run: |
+          for attempt in $(seq 1 24); do
+            if curl --fail --silent --show-error "$SITE_BASE_URL/style.css" -o /tmp/spider-style.css 2>/dev/null &&
+               grep -Fq -- '--accent: #5b48c6;' /tmp/spider-style.css; then
+              echo "The latest contrast stylesheet is live."
+              exit 0
+            fi
+            echo "Waiting for GitHub Pages deployment ($attempt/24)..."
+            sleep 10
+          done
+          echo "The expected deployed stylesheet was not found."
+          exit 1
+
+      - name: Run browser, responsive and accessibility checks
+        run: node tests/browser-qa.mjs
+
+      - name: Upload screenshots and QA report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: spider-browser-qa
+          path: artifacts/
+          if-no-files-found: warn
+          retention-days: 14
