@@ -82,7 +82,7 @@ try {
       try {
         response = await page.goto(`${SITE}/${route}`, { waitUntil: "domcontentloaded", timeout: 30000 });
         await page.locator("main").waitFor({ state: "visible", timeout: 10000 });
-        await page.evaluate(() => document.fonts?.ready);
+        await page.evaluate(() => document.fonts?.ready.then(() => true));
         await page.waitForTimeout(150);
       } catch (error) {
         fail(route, viewport.name, "page-load", error.message);
@@ -202,6 +202,7 @@ try {
       }
 
       if (SCREENSHOT_ROUTES.has(route) && (viewport.name === "desktop" || viewport.name === "mobile")) {
+        await page.evaluate(() => document.activeElement?.blur());
         await mkdir("artifacts/screenshots", { recursive: true });
         const file = `artifacts/screenshots/${safeName(route)}-${viewport.name}.png`;
         await page.screenshot({ path: file, fullPage: true, animations: "disabled" });
@@ -215,6 +216,8 @@ try {
 }
 
 const seriousAxe = report.accessibilityViolations.filter(v => v.impact === "serious" || v.impact === "critical");
+if (report.pageErrors.length) report.failures.push({ check: "uncaught-page-errors", detail: JSON.stringify(report.pageErrors) });
+if (report.requestFailures.length) report.failures.push({ check: "same-origin-request-failures", detail: JSON.stringify(report.requestFailures) });
 if (seriousAxe.length) report.failures.push({ check: "axe-serious-critical", detail: `${seriousAxe.length} serious/critical WCAG violations` });
 if (report.brokenInternalLinks.length) report.failures.push({ check: "broken-internal-links", detail: JSON.stringify(report.brokenInternalLinks) });
 
