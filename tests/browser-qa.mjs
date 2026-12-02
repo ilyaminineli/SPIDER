@@ -65,7 +65,8 @@ try {
 
   for (const route of ROUTES) {
     for (const viewport of VIEWPORTS) {
-      const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height }, deviceScaleFactor: 1 });
+      const context = await browser.newContext({ viewport: { width: viewport.width, height: viewport.height }, deviceScaleFactor: 1 });
+      const page = await context.newPage();
       const currentPage = { route: route || "/", viewport: viewport.name, status: null, title: "", h1Count: 0, horizontalOverflow: false, brokenImages: [], navLinkCount: 0, headingLevels: [], axeViolationCount: 0 };
       report.pages.push(currentPage);
 
@@ -86,7 +87,7 @@ try {
         await page.waitForTimeout(150);
       } catch (error) {
         fail(route, viewport.name, "page-load", error.message);
-        await page.close();
+        await context.close();
         continue;
       }
 
@@ -208,7 +209,7 @@ try {
         await page.screenshot({ path: file, fullPage: true, animations: "disabled" });
       }
 
-      await page.close();
+      await context.close();
     }
   }
 } finally {
